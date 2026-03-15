@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tickets - Maletsunyane Braai Festival</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+<nav>
+  <div class="logo">
+    <a href="index.html">
+      <img src="logo.png" alt="Maletsunyane Braai Festival">
+      <span class="logo-text">Maletsunyane <span>Braai Fest</span></span>
+    </a>
+  </div>
+  <div class="nav-links">
+    <a href="index.html" data-tooltip="Home page">HOME</a>
+    <a href="about.html" data-tooltip="About the festival">ABOUT</a>
+    <a href="schedule.html" data-tooltip="Event schedule">PROGRAMME</a>
+    <a href="tickets.html" class="active" data-tooltip="Get tickets">TICKETS</a>
+    <a href="contact.html" data-tooltip="Contact us">CONTACT</a>
+  </div>
+</nav>
+
+<div class="page-container">
+
+  <h1><span class="highlight">Tickets</span> & Registration</h1>
+
+  <div class="early-bird" style="background: #FFD700; color: #8B4513; padding: 1.5rem; border-radius: 60px; text-align: center; font-weight: bold; margin-bottom: 2rem; animation: pulse 2s infinite;">
+    <i class="fas fa-clock"></i> EARLY BIRD OFFER: 20% OFF until September 30, 2026!
+  </div>
+
+  <div class="pricing-grid">
+
+    <div class="pricing-card">
+      <div class="badge">POPULAR</div>
+      <div class="pricing-header">
+        <h3>Day Pass</h3>
+        <div class="price">M350 <small>per day</small></div>
+      </div>
+      <ul class="price-features">
+        <li><i class="fas fa-check"></i> Access to all activities (selected day)</li>
+        <li><i class="fas fa-check"></i> 2 complimentary drinks</li>
+        <li><i class="fas fa-check"></i> Program booklet</li>
+        <li><i class="fas fa-check"></i> Access to food market</li>
+      </ul>
+      <p class="price-note">Choose Friday, Saturday, or Sunday</p>
+      <a href="#registration" class="btn price-btn" style="display: block; text-align: center;">SELECT</a>
+    </div>
+
+    <div class="pricing-card featured">
+      <div class="badge">🔥 BEST VALUE</div>
+      <div class="pricing-header">
+        <h3>Weekend Pass</h3>
+        <div class="price">M850 <small>all 3 days</small></div>
+      </div>
+      <ul class="price-features">
+        <li><i class="fas fa-check"></i> Full access all 3 days</li>
+        <li><i class="fas fa-check"></i> 5 complimentary drinks</li>
+        <li><i class="fas fa-check"></i> Festival t-shirt & hat</li>
+        <li><i class="fas fa-check"></i> Braai tasting kit</li>
+        <li><i class="fas fa-check"></i> Access to VIP lounge</li>
+      </ul>
+      <p class="price-note">Save 20% vs buying daily passes</p>
+      <a href="#registration" class="btn price-btn" style="display: block; text-align: center;">SELECT</a>
+    </div>
+
+    <div class="pricing-card">
+      <div class="pricing-header">
+        <h3>Camping Combo</h3>
+        <div class="price">M1200 <small>per person</small></div>
+      </div>
+      <ul class="price-features">
+        <li><i class="fas fa-check"></i> Weekend Pass (all 3 days)</li>
+        <li><i class="fas fa-check"></i> 3 nights camping</li>
+        <li><i class="fas fa-check"></i> Hot breakfast x3</li>
+        <li><i class="fas fa-check"></i> Hot shower access</li>
+        <li><i class="fas fa-check"></i> Secure parking</li>
+      </ul>
+      <p class="price-note">Limited spaces - book early</p>
+      <a href="#registration" class="btn price-btn" style="display: block; text-align: center;">SELECT</a>
+    </div>
+
+    <div class="pricing-card">
+      <div class="pricing-header">
+        <h3>VIP Experience</h3>
+        <div class="price">M2500 <small>limited</small></div>
+      </div>
+      <ul class="price-features">
+        <li><i class="fas fa-check"></i> All Weekend Pass benefits</li>
+        <li><i class="fas fa-check"></i> Meet the chefs</li>
+        <li><i class="fas fa-check"></i> Exclusive VIP braai dinner</li>
+        <li><i class="fas fa-check"></i> Behind-the-scenes tour</li>
+        <li><i class="fas fa-check"></i> VIP parking & entrance</li>
+      </ul>
+      <p class="price-note">Only 50 VIP tickets available</p>
+      <a href="#registration" class="btn price-btn" style="display: block; text-align: center;">SELECT</a>
+    </div>
+
+  </div>
+
+  <div class="group-discount" style="background: #FFF0E0; padding: 2rem; border-radius: 40px; text-align: center; margin: 2rem 0;">
+    <h3><i class="fas fa-users" style="color: #FF4500;"></i> Group Discounts Available!</h3>
+    <p style="font-size: 1.2rem;">Groups of 10+ get 15% off | Corporate packages available | School groups special rates</p>
+    <a href="contact.html" class="btn btn-secondary">CONTACT US FOR GROUPS</a>
+  </div>
+
+  <h2 id="registration"><i class="fas fa-pen"></i> Registration Form</h2>
+
+  <div class="form-container">
+    <form>
+      <div class="form-group">
+        <label><i class="fas fa-user"></i> Full Name *</label>
+        <input type="text" placeholder="Enter your full name" required>
+      </div>
+
+      <div class="form-group">
+        <label><i class="fas fa-envelope"></i> Email Address *</label>
+        <input type="email" placeholder="your@email.com" required>
+      </div>
+
+      <div class="form-group">
+        <label><i class="fas fa-phone"></i> Phone Number *</label>
+        <input type="tel" placeholder="+266 XXXXXXXX" required>
+      </div>
+
+      <div class="form-group">
+        <label><i class="fas fa-globe"></i> Country of Residence *</label>
+        <select required>
+          <option value="">Select country</option>
+          <option value="LS">Lesotho</option>
+          <option value="ZA">South Africa</option>
+          <option value="Other">Other International</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label><i class="fas fa-ticket"></i> Ticket Type *</label>
+        <select required>
+          <option value="">Select ticket type</option>
+          <option value="day">Day Pass - M350/day</option>
+          <option value="weekend">Weekend Pass - M850</option>
+          <option value="camping">Camping Combo - M1200</option>
+          <option value="vip">VIP Experience - M2500</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label><i class="fas fa-calendar"></i> Select Day (for Day Pass)</label>
+        <select>
+          <option>N/A - Weekend/VIP/Camping</option>
+          <option>Friday Only</option>
+          <option>Saturday Only</option>
+          <option>Sunday Only</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label><i class="fas fa-users"></i> Number of Tickets *</label>
+        <input type="number" min="1" max="20" value="1" required>
+      </div>
+
+      <div class="form-group">
+        <label><i class="fas fa-campground"></i> Accommodation Needed?</label>
+        <select>
+          <option>No, I'll arrange my own</option>
+          <option>Yes - Camping (in combo)</option>
+          <option>Yes - Hotel recommendations</option>
+          <option>Yes - Local homestay</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label><i class="fas fa-utensils"></i> Dietary Requirements</label>
+        <textarea placeholder="Allergies, vegetarian, halal, etc." rows="3"></textarea>
+      </div>
+
+      <div class="form-group checkbox">
+        <input type="checkbox" required id="terms">
+        <label for="terms" style="display: inline;">I agree to the <a href="#" style="color: #FF4500;">terms and conditions</a> *</label>
+      </div>
+
+      <button type="submit" class="btn" style="width: 100%;"><i class="fas fa-ticket-alt"></i> REGISTER NOW (Pay Later)</button>
+      <p class="form-note" style="text-align: center; margin-top: 1rem; color: #666;">* No upfront payment required. We'll email payment instructions within 24 hours.</p>
+    </form>
+  </div>
+
+  <div style="margin: 2rem 0;">
+    <h3><i class="fas fa-question-circle"></i> Frequently Asked Questions</h3>
+    <div style="background: white; padding: 1.5rem; border-radius: 30px; border: 2px solid #D2691E;">
+      <p><strong>Q: Are children free?</strong><br>A: Children under 12 get 50% discount. Under 5s enter free.</p>
+      <p><strong>Q: Can I pay at the gate?</strong><br>A: Yes, but early bird prices only available online.</p>
+      <p><strong>Q: Is camping safe?</strong><br>A: Absolutely - 24/7 security and medical staff on site.</p>
+    </div>
+  </div>
+
+</div>
+
+<footer>
+  <div class="footer-content">
+    <div class="footer-section">
+      <h3>Maletsunyane Braai Fest</h3>
+      <p><i class="fas fa-fire"></i> Celebrating Lesotho's braai culture since 2015</p>
+      <p><i class="fas fa-location-dot"></i> Semongkong, Lesotho</p>
+      <p><i class="fas fa-phone"></i> +266 5712 4216</p>
+      <p><i class="fas fa-envelope"></i> info@maletsunyanebraai.ls</p>
+      <div class="footer-social">
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-x-twitter"></i></a>
+        <a href="#"><i class="fab fa-tiktok"></i></a>
+        <a href="#"><i class="fab fa-youtube"></i></a>
+      </div>
+    </div>
+
+    <div class="footer-section">
+      <h3>Quick Links</h3>
+      <p><a href="index.html"><i class="fas fa-chevron-right"></i> Home</a></p>
+      <p><a href="about.html"><i class="fas fa-chevron-right"></i> About Us</a></p>
+      <p><a href="schedule.html"><i class="fas fa-chevron-right"></i> Programme</a></p>
+      <p><a href="tickets.html"><i class="fas fa-chevron-right"></i> Tickets</a></p>
+      <p><a href="contact.html"><i class="fas fa-chevron-right"></i> Contact</a></p>
+    </div>
+
+    <div class="footer-section">
+      <h3>Newsletter</h3>
+      <p>Get braai tips and festival updates</p>
+      <form class="newsletter-form">
+        <input type="email" placeholder="Your email">
+        <button type="submit"><i class="fas fa-paper-plane"></i></button>
+      </form>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>&copy; 2026 Maletsunyane Braai Festival. All rights reserved.</p>
+    <div class="footer-links">
+      <a href="#">Privacy Policy</a>
+      <a href="#">Terms of Use</a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
